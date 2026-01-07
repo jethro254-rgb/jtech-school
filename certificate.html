@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Certificate</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header><h2>Certificate</h2></header>
+
+<div class="container" style="text-align:center">
+<h3>CERTIFICATE OF COMPLETION</h3>
+<p>This certifies that</p>
+<h2 id="student"></h2>
+<p>has successfully completed</p>
+<h3 id="course"></h3>
+<p>IT Skills School</p>
+
+<button onclick="window.print()">Print Certificate</button>
+</div>
+
+<script>
+document.getElementById("student").innerText =
+ localStorage.getItem("studentName");
+document.getElementById("course").innerText =
+ localStorage.getItem("completedCourse");
+</script>
+</body>
+</html>
